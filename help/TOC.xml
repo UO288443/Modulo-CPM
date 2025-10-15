@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='ISO-8859-1' ?>
+<!DOCTYPE toc
+  PUBLIC "-//Sun Microsystems Inc.//DTD JavaHelp TOC Version 1.0//EN"
+         "http://java.sun.com/products/javahelp/toc_1_0.dtd">
+
+<toc version="1.0">
+
+  <tocitem text="Introducción" target="intro"/>
+  <tocitem text="Añadir a Pedido" target="add"/>
+  <tocitem text="Eliminar del Pedido" target="remove"/>
+  <tocitem text="Filtrar Artículos" target="filtro"/>
+  <tocitem text="Juego de Memoria" target="juego"/>
+  <tocitem text="Realizar Comanda" target="comanda"/>
+
+</toc>
